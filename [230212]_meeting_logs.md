@@ -1,4 +1,4 @@
-## 개발자 포토폴리오 사이트 proj
+## 🎉개발자 포토폴리오 사이트 proj
 ![giphy](https://user-images.githubusercontent.com/77766769/218293668-22e028f6-f922-441d-ad2c-52475f57b40c.gif)
 
 - UI 협의
@@ -38,7 +38,7 @@
     - 브랜치 관리
         - git merge main 금지
 
-## Todo
+## 🗓️Todo
 
 - Stack
     - Next.js
@@ -61,7 +61,7 @@
         - constants
         - atom
 
-## 오늘 할꺼
+## 🔥오늘 할꺼
 
 - 정훈
     - Ts study
